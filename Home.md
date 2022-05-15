@@ -5,4 +5,4 @@
 |01| Shreyas Patil | Cycling | CS | |
 |02| Varun Vernekar | Drawing , Playing football | EE | |
 |03| Soumya Ganagi | Watching Movies, Reading Books| EC | | 
-|04| Sakshi Juvekar | Trekking, Dancing | Pharmacy | |
+|04| Sakshi Juvekar | Trekking, Dancing | EE | |
